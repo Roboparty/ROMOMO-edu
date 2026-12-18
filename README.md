@@ -16,6 +16,9 @@
 
 ROMOMO EDU is a series of joint modules from [RoboParty](https://roboparty.com/romodynamics_actuator) for teaching and research. All four models support CAN FD communication and debugging over USB serial.
 
+> [!IMPORTANT]
+> **This repository is a product resource library for ROMOMO EDU joint modules, not an open-source project.**
+
 ## Joint Modules
 
 | Model | Dimensions / Weight | Gear Ratio | Rated / Peak Speed | Rated / Peak Torque | Resources |

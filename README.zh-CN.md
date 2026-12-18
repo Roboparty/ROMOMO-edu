@@ -16,6 +16,9 @@
 
 ROMOMO EDU 是 [RoboParty（萝博派对）](https://roboparty.com/romodynamics_actuator) 面向教学与科研的关节模组系列，支持 CAN FD 通信和 USB 串口调试。
 
+> [!IMPORTANT]
+> **本仓库是 ROMOMO EDU 关节模组的产品资料库，并非开源项目仓库。**
+
 ## 关节模组
 
 | 型号 | 尺寸 / 重量 | 减速比 | 额定 / 峰值转速 | 额定 / 峰值扭矩 | 资料 |
