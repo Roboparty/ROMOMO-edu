@@ -25,7 +25,7 @@ ROMOMO EDU is a series of joint modules from [RoboParty](https://roboparty.com/r
 |---|---|---:|---:|---:|---|
 | [**EDU5552-2CV1.0**](modules/EDU5552/) | ∅55×52 mm · &lt;380 g | 36 | 153/189 rpm | 9/30 N·m | [Spec](modules/EDU5552/EDU5552-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5552/EDU5552-2C-V1.0.STEP) · [Hardware drawings](modules/EDU5552/EDU5552-2C-Hardware-Drawings.pdf) |
 | [**EDU12055-2CV1.0**](modules/EDU12055/) | ∅120×55 mm · &lt;1420 g | 9 | 167/200 rpm | 40/120 N·m | [Spec](modules/EDU12055/EDU12055-2C-Spec-V1.0.pdf) · [STEP](modules/EDU12055/EDU12055-2C-V1.0.STEP) · [Hardware drawings](modules/EDU12055/EDU12055-2C-Hardware-Drawings.pdf) |
-| [**EDU5757-2CV1.0**](modules/EDU5757/) | ∅57×57 mm · &lt;416 g | 42 | 60/117 rpm | 9/30 N·m | [Spec](modules/EDU5757/EDU5757-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5757/EDU5757-2C-V1.0.STEP) · [Hardware drawings](modules/EDU5757-EDU5747-Hardware-Drawings.pdf) · [Load test](modules/EDU5757/EDU5757-2C-Load-Test-Report-V1.0.en.xlsx) |
+| [**EDU5757-2CV1.0**](modules/EDU5757/) | ∅57×57 mm · &lt;416 g | 42 | 60/117 rpm | 9/30 N·m | [Spec](modules/EDU5757/EDU5757-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5757/EDU5757-2C-V1.0.STEP) · [Hardware drawings](modules/EDU5757-EDU5747-Hardware-Drawings.pdf) · [Test report](modules/EDU5757/EDU5757-2C-Load-Test-Report-V1.0.en.xlsx) |
 | [**EDU5747-2CV1.0**](modules/EDU5747/) | ∅57×47 mm · &lt;310 g | 10 | 330/410 rpm | 3/7 N·m | [Spec](modules/EDU5747/EDU5747-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5747/EDU5747-2C-V1.0.STEP) · [Hardware drawings](modules/EDU5757-EDU5747-Hardware-Drawings.pdf) |
 
 > For RMM series joint modules, see [ROMOMO](https://github.com/Roboparty/ROMOMO).

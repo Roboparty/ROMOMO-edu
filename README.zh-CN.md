@@ -25,7 +25,7 @@ ROMOMO EDU 是 [RoboParty（萝博派对）](https://roboparty.com/romodynamics_
 |---|---|---:|---:|---:|---|
 | [**EDU5552-2CV1.0**](modules/EDU5552/) | ∅55×52 mm · &lt;380 g | 36 | 153/189 rpm | 9/30 N·m | [规格书](modules/EDU5552/EDU5552-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5552/EDU5552-2C-V1.0.STEP) · [硬件图纸](modules/EDU5552/EDU5552-2C-Hardware-Drawings.pdf) |
 | [**EDU12055-2CV1.0**](modules/EDU12055/) | ∅120×55 mm · &lt;1420 g | 9 | 167/200 rpm | 40/120 N·m | [规格书](modules/EDU12055/EDU12055-2C-Spec-V1.0.pdf) · [STEP](modules/EDU12055/EDU12055-2C-V1.0.STEP) · [硬件图纸](modules/EDU12055/EDU12055-2C-Hardware-Drawings.pdf) |
-| [**EDU5757-2CV1.0**](modules/EDU5757/) | ∅57×57 mm · &lt;416 g | 42 | 60/117 rpm | 9/30 N·m | [规格书](modules/EDU5757/EDU5757-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5757/EDU5757-2C-V1.0.STEP) · [硬件图纸](modules/EDU5757-EDU5747-Hardware-Drawings.pdf) · [负载报告](modules/EDU5757/EDU5757-2C-Load-Test-Report-V1.0.zh-CN.xlsx) |
+| [**EDU5757-2CV1.0**](modules/EDU5757/) | ∅57×57 mm · &lt;416 g | 42 | 60/117 rpm | 9/30 N·m | [规格书](modules/EDU5757/EDU5757-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5757/EDU5757-2C-V1.0.STEP) · [硬件图纸](modules/EDU5757-EDU5747-Hardware-Drawings.pdf) · [测试报告](modules/EDU5757/EDU5757-2C-Load-Test-Report-V1.0.zh-CN.xlsx) |
 | [**EDU5747-2CV1.0**](modules/EDU5747/) | ∅57×47 mm · &lt;310 g | 10 | 330/410 rpm | 3/7 N·m | [规格书](modules/EDU5747/EDU5747-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5747/EDU5747-2C-V1.0.STEP) · [硬件图纸](modules/EDU5757-EDU5747-Hardware-Drawings.pdf) |
 
 > RMM 系列请参阅 [ROMOMO](https://github.com/Roboparty/ROMOMO)。
@@ -65,7 +65,7 @@ git clone https://github.com/Roboparty/ROMOMO-edu.git
 
 <a id="community"></a>
 
-## 社区交流
+<h2 align="center">社区交流</h2>
 
 <p align="center">
   <a href="https://roboparty.com"><img src="https://img.shields.io/badge/Website-RoboParty-2563EB?style=flat-square&labelColor=6B7280" alt="Website: RoboParty" height="24"></a>
