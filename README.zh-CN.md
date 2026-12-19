@@ -65,7 +65,7 @@ git clone https://github.com/Roboparty/ROMOMO-edu.git
 
 <a id="community"></a>
 
-<h2 align="center">社区交流</h2>
+## 社区交流
 
 <p align="center">
   <a href="https://roboparty.com"><img src="https://img.shields.io/badge/Website-RoboParty-2563EB?style=flat-square&labelColor=6B7280" alt="Website: RoboParty" height="24"></a>
