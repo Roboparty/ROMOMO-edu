@@ -8,7 +8,7 @@
 [![Product Page](https://img.shields.io/badge/Product-ROMOMO-0b7285?style=flat-square)](https://roboparty.com/romodynamics_actuator)
 [![License](https://img.shields.io/badge/License-CERN--OHL--W--2.0%20%26%20CC--BY--SA--4.0-2f9e44?style=flat-square)](LICENSES.md)
 
-[中文说明](README.zh-CN.md) · [Quick Start](#quick-start) · [Documentation](#documentation) · [Download](#download) · [License](#license) · [Community](#community)
+[中文说明](README.zh-CN.md) · [Quick Start](#quick-start) · [Documentation](#documentation) · [Download](#download) · [License](#license)
 
 </div>
 
@@ -59,21 +59,3 @@ git clone https://github.com/Roboparty/ROMOMO-edu.git
 Third-party and vendor-supplied files retain their original terms. These licenses do not grant trademark, patent, privacy, or publicity rights; RoboParty, Roboto Origin, and related marks remain subject to applicable trademark rules.
 
 > **Disclaimer:** Materials in this repository are provided as-is for reference, development, and testing only. Test reports and test cases do not constitute safety, performance, or fitness-for-purpose guarantees. Independently validate against your actual hardware, software versions, and operating environment before use.
-
-<a id="community"></a>
-
-## Community
-
-<p align="center">
-  <a href="https://roboparty.com"><img src="https://img.shields.io/badge/Website-RoboParty-2563EB?style=flat-square&labelColor=6B7280" alt="Website: RoboParty" height="24"></a>
-  <a href="https://qm.qq.com/q/JqZNKhqNWK"><img src="https://img.shields.io/badge/QQ-546376843-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ group 546376843" height="24"></a>
-  <a href="assets/wechat.png"><img src="https://img.shields.io/badge/WeChat-RoboParty-07C160?style=flat-square&logo=wechat&logoColor=white" alt="WeChat: RoboParty community QR code" height="24"></a>
-  <a href="https://x.com/RoboParty_DEV"><img src="https://img.shields.io/badge/X-%40RoboParty_DEV-181818?style=flat-square&logo=x&logoColor=white" alt="X: @RoboParty_DEV" height="24"></a>
-  <a href="https://discord.gg/DTcW6rR3Xa"><img src="https://img.shields.io/badge/Discord-roboparty-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: roboparty" height="24"></a>
-  <a href="https://t.me/RoboParty_channel1"><img src="https://img.shields.io/badge/Telegram-RoboParty-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram: RoboParty_channel1" height="24"></a>
-  <a href="https://space.bilibili.com/3546938634930456"><img src="https://img.shields.io/badge/Bilibili-roboparty-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili: roboparty" height="24"></a>
-</p>
-
-<p align="center">
-  <a href="LICENSES.md">CERN-OHL-W-2.0 &amp; CC BY-SA 4.0</a> &nbsp; · &nbsp; © <a href="https://roboparty.com">RoboParty</a> &nbsp; · &nbsp; <a href="#top">Back to top</a>
-</p>
